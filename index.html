@@ -389,6 +389,7 @@ document.querySelectorAll('.lng button').forEach(b=>b.setAttribute('aria-pressed
 try{localStorage.setItem('gng-lang',l)}catch(e){}
 if(typeof upd==='function')upd();if(typeof draw==='function')draw()}
 document.querySelectorAll('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+document.querySelector('header .logo').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:'instant'});history.replaceState(null,'',location.pathname+location.search)});
 
 const WA='+40 754 530 902';
 for(const a of document.querySelectorAll('.wa')){const t=a.dataset.t||('Jó napot! Időpontot szeretnék kérni'+(a.dataset.s?': '+a.dataset.s:'')+'.');a.href='https://wa.me/'+WA.replace(/\D/g,'')+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
