@@ -41,12 +41,12 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <header>
 <div class="wrap">
 <a class="logo" href="#top" aria-label="GNG Autoservice, kezdőlap"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></a>
-<nav aria-label="Fő menü"><a href="#szolg">Szolgáltatások</a><a href="#ajanlat">Árajánlat</a><a href="#terkep">Kapcsolat</a></nav>
+<nav aria-label="Fő menü"><a href="#szolg">Szolgáltatások</a><a href="#urlap">Árajánlat</a><a href="#terkep">Kapcsolat</a></nav>
 </div>
 </header>
 
 <style>
-#xp{position:relative;height:800vh;background:var(--a);color:var(--w)}
+#xp{position:relative;height:990vh;background:var(--a);color:var(--w)}
 #szolg{position:absolute;left:0;top:calc(679vh + 62px);height:1px;width:1px}
 #terkep{position:absolute;left:0;top:calc(301vh + 28px);height:1px;width:1px}
 .stg{position:sticky;top:64px;height:calc(100vh - 64px);min-height:540px;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 72%,#2d2d2b 0,#1E1E1E 70%)}
@@ -72,7 +72,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 .sky{position:absolute;left:0;bottom:15%;width:300%;height:24%}
 .road{position:absolute;left:0;right:0;bottom:0;height:15%;background:#2a2a28;border-top:3px solid #3d3d39}
 .road i{position:absolute;left:0;right:0;top:46%;height:5px;background:repeating-linear-gradient(90deg,var(--y) 0 48px,transparent 48px 96px)}
-.cap2{position:absolute;left:0;right:0;top:12%;text-align:center;z-index:3;opacity:0;color:var(--w);font-size:clamp(30px,4.6vw,54px);padding:0 20px}.cap2 em{color:var(--y)}
+.cap2{position:absolute;left:0;right:0;top:12%;pointer-events:none;text-align:center;z-index:3;opacity:0;color:var(--w);font-size:clamp(30px,4.6vw,54px);padding:0 20px}.cap2 em{color:var(--y)}
 .world{position:absolute;inset:0;z-index:2;pointer-events:none}
 .set{position:absolute;inset:0;z-index:2}
 .skip{display:inline-block;margin-top:16px;color:#b5b5b0;font-size:14px}.skip:hover{color:var(--y)}
@@ -96,8 +96,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <div class="stg" id="stg">
 <div class="intro" id="intro">
 <h1 id="top">Ismerjük az autója <em>minden darabját.</em></h1>
-<p>Átnézzük, elmondjuk, mit találtunk, és csak az Ön engedélyével javítunk.</p>
-<div class="ib"><a class="btn hb wa" href="#kapcs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>Időpontot kérek</a></div>
+<p>Átnézzük, elmondjuk, mit találtunk, és az Ön engedélyével javítunk.</p>
 <a class="skip" href="#szolg">Ugrás a szolgáltatásokra ↓</a>
 </div>
 
@@ -206,19 +205,24 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <div class="mc" id="mc">
 <h2>Itt találja <em>a műhelyt.</em></h2>
 <dl><div><dt>Cím</dt><dd>Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)</dd></div><div><dt>Nyitvatartás</dt><dd>Hétfő–Péntek 9:00–17:00</dd></div></dl>
-<div class="ib" style="justify-content:flex-start"><a class="btn hb" id="route" href="#kapcs">Útvonaltervezés</a><a class="btn ghost wa" href="#kapcs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>WhatsApp</a></div>
+<div class="ib" style="justify-content:flex-start"><a class="btn hb" id="route" href="#kapcs">Útvonaltervezés</a></div>
 <p class="cap">Gyergyószentmiklós, a Belcina-patak mellett. Az Útvonaltervezés gomb a Google Térképen nyitja meg.</p>
 </div>
 </div>
 <div id="parts"></div>
 <p class="hint" id="hint">Görgessen lefelé</p>
 </div>
-<div id="szolg"></div><div id="terkep"></div>
+<div id="szolg"></div><div id="terkep"></div><div id="vh8" style="position:absolute;left:0;top:0;width:0;height:800vh;visibility:hidden"></div>
 </section>
 
 <style>
-#ajanlat{position:relative;z-index:5;background:var(--a);padding:56px 0 88px}
-.board{max-width:900px;margin:0 auto;background:#2b2b29;border:1px solid #3a3a36;border-radius:20px;padding:58px 20px 20px;position:relative;transform-origin:50% 0;will-change:transform}
+#ajanlat{position:relative;z-index:5;margin-top:calc(-1 * max(540px,100vh - 64px));background:linear-gradient(transparent max(540px,100vh - 64px),var(--a) 0);padding:56px 0 88px}
+#board.hid{opacity:0;pointer-events:none}
+.board.fake{position:absolute;top:0;left:0;margin:0;max-width:none;z-index:3;opacity:0;pointer-events:none;transform-origin:50% 0;will-change:transform}
+.fake .paper{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}
+.fake .f{position:relative}.fake .ic{opacity:0}.fake h2{position:relative}
+
+.board{max-width:900px;margin:0 auto;background:#2b2b29;border:1px solid #3a3a36;border-radius:20px;padding:58px 20px 20px;position:relative}
 .clip{position:absolute;top:-26px;left:50%;width:220px;transform:translateX(-50%);z-index:2}
 .paper{background:#F4F4F2;color:#1E1E1E;border-radius:6px;padding:34px clamp(18px,4vw,44px) 30px}
 .paper h2{color:#1E1E1E}.paper h2 em{background:linear-gradient(transparent 62%,#FFC300 62%);font-style:italic}
@@ -243,16 +247,16 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 .send{margin-top:24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .send .btn{background:#1F5FBF;color:#fff;font-size:17px}.send .btn:hover{background:#174A94}
 .send p{margin:0;font-size:13px;color:#5e5e5a;max-width:40ch}
-@media(max-width:700px){.ck{grid-template-columns:repeat(2,minmax(0,1fr))}.fg{grid-template-columns:minmax(0,1fr)}.board{padding:50px 10px 10px;border-radius:14px}}
+@media(max-width:700px){.board{padding:46px 8px 8px;border-radius:14px}.paper{padding:24px 14px 20px}.paper h3{margin:20px 0 10px;font-size:16px}.paper .why{font-size:15px}.ck{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.it{flex-direction:row;justify-content:flex-start;gap:8px;padding:6px 8px;text-align:left;font-size:13px;min-height:48px}.it .icw{flex:none;width:40px;height:30px}.it:has(input:checked)::after{top:2px;right:5px}.fg{gap:12px 10px;align-items:start}.f label{font-size:13px}.f label i{display:block}.f .hn{font-size:12px}.f input,.f select{padding:10px}.send .btn{width:100%}}
 </style>
 <section id="ajanlat" aria-label="Árajánlatkérés">
+<div id="urlap" style="position:absolute;top:12px;left:0;width:1px;height:1px"></div>
 <div class="wrap">
 <div class="board" id="board">
 <svg class="clip" viewBox="0 0 220 74" aria-hidden="true"><path d="M80,34 A30,30 0 0 1 140,34" fill="none" stroke="#FFC300" stroke-width="14"/><circle cx="110" cy="14" r="5" fill="#2b2b29"/><rect x="8" y="30" width="204" height="40" rx="9" fill="#FFC300" stroke="#8f6c00" stroke-width="2"/><rect x="24" y="38" width="172" height="8" rx="4" fill="#FFE27A"/><circle cx="34" cy="56" r="5" fill="#8f6c00"/><circle cx="186" cy="56" r="5" fill="#8f6c00"/></svg>
 <div class="paper">
 <h2>Kérjen <em>pontos árat.</em></h2>
 <p class="why">Miért kérjük ezeket az adatokat? Ugyanaz a munka autónként nagyon eltérő áron jöhet ki, ezért nem adunk általános árat. Az Ön autójára mondunk pontos árat.</p>
-<div class="rg2"><div>Kuplungcsere, egyszerű benzines motornál<b>800 lej</b></div><div>kéttömegű lendkerekes dízelnél<b>5 500 lej</b></div></div>
 <h3>Mire kér árajánlatot?</h3>
 <div class="ck" id="ck"></div>
 <h3>Az autó adatai</h3>
@@ -273,11 +277,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </div>
 </section>
 
-<style>
-.tk{background:var(--y);color:var(--a);overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:800;font-stretch:125%;font-size:22px}
-.tk div{display:inline-block;will-change:transform}
-</style>
-<div class="tk" aria-hidden="true"><div id="tk">MOTOR · VÁLTÓ · FÉKCSERE · FUTÓMŰ · FUTÓSZÖG · KLÍMA · AKKUMULÁTOR · DIAGNOSZTIKA · MOTOR · VÁLTÓ · FÉKCSERE · FUTÓMŰ · FUTÓSZÖG · KLÍMA · AKKUMULÁTOR · DIAGNOSZTIKA ·</div></div>
+
 
 <style>
 footer{background:#141414;color:#b5b5b0;padding:28px 0;font-size:14px}
@@ -294,17 +294,29 @@ const S=[
 {n:'Váltó',d:'Váltójavítás, kuplungcsere',s:[440,226,120,92],vb:'0 0 130 100',g:`<defs>${M}</defs><path d="M10,50 C10,20 30,8 52,10 L110,30 C122,34 124,66 110,70 L52,90 C30,92 10,80 10,50 Z" fill="url(#mt)"/><circle cx="40" cy="50" r="22" fill="none" stroke="#3b3b38" stroke-width="4" stroke-dasharray="6 4"/><circle cx="40" cy="50" r="8" fill="#FFC300"/><path d="M70,30 L70,70 M88,36 L88,64" stroke="#7d8186" stroke-width="3"/><rect x="104" y="8" width="8" height="26" rx="3" fill="#2b2b2b"/>`},
 {n:'Fékcsere',d:'Betét, tárcsa, fékfolyadék',s:[740,270,100,100],vb:'0 0 100 100',g:`<defs>${M}</defs><circle cx="50" cy="50" r="44" fill="url(#mt)"/><circle cx="50" cy="50" r="38" fill="none" stroke="#8a8e93" stroke-width="1.5"/><g fill="#45484c"><circle cx="50" cy="20" r="2.6"/><circle cx="76" cy="35" r="2.6"/><circle cx="76" cy="65" r="2.6"/><circle cx="50" cy="80" r="2.6"/><circle cx="24" cy="65" r="2.6"/><circle cx="24" cy="35" r="2.6"/></g><circle cx="50" cy="50" r="16" fill="#3b3b38"/><circle cx="50" cy="50" r="5" fill="#bdbdb8"/><path d="M74,14 A44,44 0 0 1 96,52 L80,54 A30,30 0 0 0 66,26 Z" fill="#FFC300" stroke="#8f6c00" stroke-width="1.5"/>`},
 {n:'Futómű',d:'Lengéscsillapító, rugó, gömbfej',s:[192,214,52,98],vb:'0 0 70 130',g:`<rect x="30" y="4" width="10" height="122" rx="4" fill="#3b3b38"/><rect x="14" y="6" width="42" height="8" rx="3" fill="#6b6b67"/><path d="M14,22 L56,32 L14,42 L56,52 L14,62 L56,72 L14,82 L56,92 L14,102" fill="none" stroke="#FFC300" stroke-width="7" stroke-linecap="round"/><circle cx="35" cy="120" r="8" fill="none" stroke="#6b6b67" stroke-width="5"/>`},
-{n:'Futószög',d:'Futómű-geometria beállítása',s:[148,254,132,132],vb:'0 0 110 110',g:`<circle cx="55" cy="58" r="40" fill="#1a1a1a"/><circle cx="55" cy="58" r="26" fill="url(#mtr)"/><defs><radialGradient id="mtr"><stop offset="0" stop-color="#f2f2ef"/><stop offset="1" stop-color="#8e8e8a"/></radialGradient></defs><circle cx="55" cy="58" r="6" fill="#3b3b38"/><path d="M55,6 L55,106" stroke="#F4F4F2" stroke-width="1.5" stroke-dasharray="4 4"/><path d="M47,6 L63,106" stroke="#FFC300" stroke-width="2.5"/><path d="M55,18 A40,40 0 0 1 62,18.6" fill="none" stroke="#FFC300" stroke-width="3"/>`},
+{n:'Futószög',d:'Futómű-geometria beállítása',s:[626,150,64,64],vb:'0 0 110 110',g:`<circle cx="55" cy="55" r="44" fill="none" stroke="#2b2b2b" stroke-width="13"/><circle cx="55" cy="55" r="44" fill="none" stroke="#5d6166" stroke-width="2"/><path d="M14,50 Q55,40 96,50 M55,60 L55,98" stroke="#3b3b38" stroke-width="12" stroke-linecap="round" fill="none"/><circle cx="55" cy="55" r="16" fill="#3b3b38"/><circle cx="55" cy="55" r="10" fill="#FFC300"/><path d="M47,11 A44,44 0 0 1 63,11" fill="none" stroke="#FFC300" stroke-width="13"/>`},
 {n:'Klíma',d:'Töltés, tisztítás, szivárgáskeresés',s:[902,238,64,58],vb:'0 0 110 100',g:`<rect x="8" y="10" width="62" height="80" rx="4" fill="#5d6166"/><path d="M14,18 L64,18 M14,28 L64,28 M14,38 L64,38 M14,48 L64,48 M14,58 L64,58 M14,68 L64,68 M14,78 L64,78" stroke="#c9ccd0" stroke-width="2"/><circle cx="88" cy="60" r="16" fill="#3b3b38" stroke="#9a9a96" stroke-width="3"/><circle cx="88" cy="60" r="5" fill="#FFC300"/><path d="M88,12 L88,36 M78,18 L98,30 M98,18 L78,30" stroke="#FFC300" stroke-width="3" stroke-linecap="round"/>`},
 {n:'Akkumulátor',d:'Mérés, csere, töltésellenőrzés',s:[72,238,84,69],vb:'0 0 110 90',g:`<rect x="8" y="22" width="94" height="62" rx="5" fill="#2b2b2b"/><rect x="8" y="22" width="94" height="12" rx="4" fill="#3d3d3a"/><rect x="20" y="12" width="14" height="12" rx="2" fill="#C0262D"/><rect x="76" y="12" width="14" height="12" rx="2" fill="#6b6b67"/><rect x="8" y="50" width="94" height="12" fill="#FFC300"/><path d="M24,6 L30,6 M27,3 L27,9 M80,6 L86,6" stroke="#F4F4F2" stroke-width="2"/>`},
 {n:'Diagnosztika',d:'Hibakód-olvasás, hibakeresés',s:[606,214,70,52],vb:'0 0 120 90',g:`<rect x="6" y="8" width="64" height="76" rx="8" fill="#2b2b2b" stroke="#6b6b67" stroke-width="2"/><rect x="14" y="16" width="48" height="34" rx="3" fill="#0e1217"/><path d="M17,38 L27,38 L31,26 L37,44 L42,32 L47,38 L59,38" fill="none" stroke="#FFC300" stroke-width="2"/><circle cx="26" cy="66" r="6" fill="#FFC300"/><circle cx="50" cy="66" r="6" fill="#6b6b67"/><path d="M70,46 C90,46 88,70 100,70" fill="none" stroke="#3b3b38" stroke-width="4"/><path d="M98,60 L116,60 L112,80 L102,80 Z" fill="#5d6166"/>`}
 ];
 const sg=document.getElementById('sg'),pw=document.getElementById('parts');
-sg.innerHTML=S.map((s,i)=>`<a class="sv" data-i="${i}" href="#ajanlat"><div class="slot"></div><h3>${s.n}</h3><p>${s.d}</p><span>Árajánlatot kérek →</span></a>`).join('');
+sg.innerHTML=S.map((s,i)=>`<a class="sv" data-i="${i}" href="#urlap"><div class="slot"></div><h3>${s.n}</h3><p>${s.d}</p><span>Árajánlatot kérek →</span></a>`).join('');
 const ck=document.getElementById('ck');
 ck.innerHTML=S.map((s,i)=>`<label class="it"><input type="checkbox" value="${s.n}" id="c${i}"><span class="icw"><span class="ic"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></span></span>${s.n}</label>`).join('');
 for(const a of sg.querySelectorAll('.sv'))a.addEventListener('click',()=>{const c=document.getElementById('c'+a.dataset.i);if(c){c.checked=true;upd()}});
 pw.innerHTML=S.map(s=>`<div class="pt" aria-hidden="true"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></div>`).join('');
+const rb=document.getElementById('board'),rp=rb.querySelector('.paper');
+const fb=document.createElement('div');fb.className='board fake';fb.setAttribute('aria-hidden','true');
+fb.appendChild(rb.querySelector('.clip').cloneNode(true));
+const fp=document.createElement('div');fp.className='paper';fb.appendChild(fp);
+const hs=rp.querySelectorAll('h3');
+[rp.querySelector('h2'),rp.querySelector('.why'),hs[0],rp.querySelector('.ck'),hs[1]].forEach(n=>fp.appendChild(n.cloneNode(true)));
+const ffg=document.createElement('div');ffg.className='fg';fp.appendChild(ffg);
+[...rp.querySelectorAll('#qf .f')].slice(0,4).forEach(n=>ffg.appendChild(n.cloneNode(true)));
+fb.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));fb.querySelectorAll('[for]').forEach(n=>n.removeAttribute('for'));
+fb.querySelectorAll('input,select,textarea').forEach(n=>{n.disabled=true;n.tabIndex=-1;n.removeAttribute('placeholder')});
+fb.querySelectorAll('.hn,.er').forEach(n=>n.remove());
+document.getElementById('stg').appendChild(fb);
 
 const WA='+40 754 530 902';
 for(const a of document.querySelectorAll('.wa')){const t=a.dataset.t||('Jó napot! Időpontot szeretnék kérni'+(a.dataset.s?': '+a.dataset.s:'')+'.');a.href='https://wa.me/'+WA.replace(/\D/g,'')+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
@@ -324,8 +336,8 @@ document.getElementById('ck').addEventListener('change',upd);upd();
 qsend.addEventListener('click',e=>{let first=null;for(const[id,ok]of req){const el=qs(id),f=el.closest('.f');if(!ok(el.value)){f.classList.add('bad');first=first||el}}if(first){e.preventDefault();first.focus();first.scrollIntoView({block:'center',behavior:'smooth'})}else upd()});
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
-const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),tk=$('tk'),scn=$('scn'),set=$('set'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff'),arms=$('arms'),cap2=$('cap2');
-const board=$('board'),ics=[...document.querySelectorAll('#ck .ic')],icws=[...document.querySelectorAll('#ck .icw')];
+const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),scn=$('scn'),set=$('set'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff'),arms=$('arms'),cap2=$('cap2');
+const board=$('board'),vh8=$('vh8'),ficw=[...fb.querySelectorAll('.icw')];
 const pts=[...pw.children],slots=[...sg.querySelectorAll('.slot')],whr=[...carw.querySelectorAll('.whr')];
 const cl=v=>Math.min(1,Math.max(0,v)),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,sm=t=>t*t*(3-2*t),eo=t=>1-Math.pow(1-t,3);
 const seg=(P,a,b)=>cl((P-a)/(b-a));
@@ -334,13 +346,14 @@ let tick=false;
 function draw(){
 tick=false;
 const tot=xp.offsetHeight-stg.offsetHeight;
-let P=cl(-xp.getBoundingClientRect().top/Math.max(1,tot));
-if(rm)P=P<.2?0:P<.7?.43:1;
+const sc0=-xp.getBoundingClientRect().top,tot8=vh8.offsetHeight-stg.offsetHeight;
+let P=cl(sc0/Math.max(1,tot8)),Q=cl((sc0-tot8)/Math.max(1,tot-tot8));
+if(rm){P=P<.2?0:P<.7?.43:1;Q=Q>0?1:0}
 const sw=stg.clientWidth,sh=stg.clientHeight,W=carw.offsetWidth,mob=sw<760;
 const sc=Math.min(.55,.55*sw/(1.65*W)),Wc=W*sc,Wg=Wc*1.65,Hg=Wg*.65,Hc=Wc*.42;
 const gxf=sw-Wg-sw*.04,door=gxf+Wg*.06;
 const cs=Math.min(sw*.3,door-Wc/2-14),cf=gxf+Wg*.55;
-intro.style.opacity=1-seg(P,0,.05);intro.style.transform=`translateY(${-50*seg(P,0,.05)}px)`;
+intro.style.opacity=1-seg(P,0,.05);intro.style.pointerEvents=P>.03?'none':'';intro.style.transform=`translateY(${-50*seg(P,0,.05)}px)`;
 hint.style.opacity=P>.01?0:1;
 cap2.style.opacity=(seg(P,.08,.12)*(1-seg(P,.22,.26))).toFixed(3);
 // drive to the garage
@@ -377,27 +390,37 @@ mp.style.transform=mob?`translateY(${((1-cA)*-20).toFixed(1)}px)`:`translate(${(
 // x-ray and explode into the menu
 const wo=1-seg(P,.82,.88);world.style.opacity=wo;
 body.style.opacity=(1-.8*seg(P,.74,.80)).toFixed(3);
-const mo=seg(P,.86,.93);menu.style.opacity=mo;menu.classList.toggle('live',mo>.9);
-if(P>.72){
-const sr=stg.getBoundingClientRect(),cr=carw.getBoundingClientRect(),k=cr.width/1000;
+const mo=seg(P,.86,.93)*(1-seg(Q,0,.1));menu.style.opacity=mo;menu.classList.toggle('live',mo>.9);
+const sr=stg.getBoundingClientRect(),rel=xp.getBoundingClientRect().bottom<=innerHeight+2;
+// fake clipboard geometry: final = where the real board will sit when the scene releases
+const left=board.offsetLeft,fw=board.offsetWidth,ftop=board.offsetTop;
+fb.style.width=fw+'px';fb.style.left=left+'px';fb.style.top=ftop+'px';
+const fhh=fb.offsetHeight,s0=Math.min(.62,(sh*.8)/fhh,(sw*.92)/fw);
+const zt=ease(seg(Q,.58,.92)),fs=s0+(1-s0)*zt;
+const smallTop=(sh-fhh*s0)/2,drop=(1-ease(seg(Q,.04,.16)))*70;
+const fty=(smallTop-ftop)*(1-zt)+drop,frot=-5*(1-zt);
+fb.style.transform=`translateY(${fty.toFixed(1)}px) scale(${fs.toFixed(4)}) rotate(${frot.toFixed(2)}deg)`;
+const fo=seg(Q,.04,.14)*(rel?0:1);fb.style.opacity=fo.toFixed(3);
+// real board: kept hidden and pinned to its final spot until the hand-off
+const hand=rm?1:seg(Q,.94,1);
+board.classList.toggle('hid',!rel&&hand<=0);board.style.opacity=rel?'':hand.toFixed(3);
+board.style.transform=rel?'none':`translateY(${(-(tot-sc0)).toFixed(1)}px)`;
+// parts: car -> menu slots -> fake clipboard icons
+if(P>.72&&!rel){
+const cr=carw.getBoundingClientRect(),k=cr.width/1000;
 pts.forEach((el,i)=>{
 const s=S[i].s,a={x:cr.left-sr.left+s[0]*k,y:cr.top-sr.top+s[1]*k,w:s[2]*k,h:s[3]*k};
 const r=slots[i].getBoundingClientRect(),b={x:r.left-sr.left,y:r.top-sr.top,w:r.width,h:r.height};
 const t=ease(seg(P,.78+i*.01,.90+i*.01));
-el.style.opacity=seg(P,.74,.79);
-el.style.width=(a.w+(b.w-a.w)*t)+'px';el.style.height=(a.h+(b.h-a.h)*t)+'px';
-el.style.transform=`translate(${a.x+(b.x-a.x)*t}px,${a.y+(b.y-a.y)*t}px) rotate(${Math.sin(t*Math.PI)*(i%2?8:-8)}deg)`;
+let x=a.x+(b.x-a.x)*t,y=a.y+(b.y-a.y)*t,w=a.w+(b.w-a.w)*t,h=a.h+(b.h-a.h)*t,rot=Math.sin(t*Math.PI)*(i%2?8:-8);
+const f2=ease(seg(Q,.10+i*.03,.34+i*.03));
+if(f2>0){const c=ficw[i].getBoundingClientRect(),d={x:c.left-sr.left,y:c.top-sr.top,w:c.width,h:c.height};
+x+= (d.x-x)*f2;y+=(d.y-y)*f2;w+=(d.w-w)*f2;h+=(d.h-h)*f2;rot=Math.sin(f2*Math.PI)*(i%2?-14:14)}
+el.style.opacity=(seg(P,.74,.79)*(1-seg(Q,.97,1))).toFixed(3);
+el.style.width=w+'px';el.style.height=h+'px';
+el.style.transform=`translate(${x}px,${y}px) rotate(${rot}deg)`;
 });
 }else pts.forEach(el=>el.style.opacity=0);
-const rel=xp.getBoundingClientRect().bottom<=innerHeight+2;
-const bt=board.getBoundingClientRect().top,q=rm?1:cl((innerHeight-bt)/(innerHeight*.75));
-board.style.transform=rm?'none':`translateY(${((1-ease(q))*90).toFixed(1)}px) rotate(${((1-ease(q))*-2.5).toFixed(2)}deg)`;
-if(rel)pts.forEach(el=>el.style.opacity=0);
-ics.forEach((ic,i)=>{if(!rel||rm){ic.style.transform='none';ic.style.opacity=rel||rm?1:0;return}
-const w=icws[i].getBoundingClientRect(),r=slots[i].getBoundingClientRect(),e=ease(cl(q*1.15-i*.02));
-const k=Math.min(r.width/w.width,r.height/w.height);const ox=r.left+(r.width-w.width*k)/2-w.left,oy=r.top+(r.height-w.height*k)/2-w.top;
-ic.style.opacity=1;ic.style.transform=`translate(${(ox*(1-e)).toFixed(1)}px,${(oy*(1-e)).toFixed(1)}px) scale(${(k+(1-k)*e).toFixed(4)})`;});
-if(!rm)tk.style.transform=`translateX(${-(scrollY*.35%1400).toFixed(1)}px)`;
 }
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(draw)}},{passive:true});
 addEventListener('resize',draw);document.fonts&&document.fonts.ready.then(draw);draw();
