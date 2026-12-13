@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GNG Autoservice weboldal</title>
-<meta name="claude:search" content="Weboldal-terv egy autószerelő műhelynek, a GNG Autoservice-nek. A nyitóképen egy sárga autó látszik, amely görgetés közben darabjaira esik, és a darabokból áll össze a szolgáltatások menüje: motor, váltó, fék, futómű, futószög, klíma, akkumulátor, diagnosztika. Alatta munkamenet, ártáblázat és elérhetőség, sárga–antracit arculattal.">
+<meta name="claude:search" content="Weboldal-terv egy autószerelő műhelynek, a GNG Autoservice-nek. Görgetés közben egy sárga autó esti úton a műhelyhez hajt, megjelenik a cím és a térkép, majd az autót felemelik és darabjaira bontják, amiből a szolgáltatások menüje áll össze: motor, váltó, fék, futómű, futószög, klíma, akkumulátor, diagnosztika. Végül egy írótáblán WhatsAppon elküldhető árajánlatkérő űrlap, sárga–antracit arculattal.">
 <style>
 @font-face{font-family:'Archivo';src:url('archivo') format('truetype');font-weight:100 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
 @font-face{font-family:'Archivo';src:url('archivo-italic') format('truetype');font-weight:100 900;font-stretch:62% 125%;font-style:italic;font-display:swap}
@@ -41,7 +41,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <header>
 <div class="wrap">
 <a class="logo" href="#top" aria-label="GNG Autoservice, kezdőlap"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></a>
-<nav aria-label="Fő menü"><a href="#szolg">Szolgáltatások</a><a href="#menet">Hogyan dolgozunk</a><a href="#ajanlat">Árajánlat</a><a href="#terkep">Kapcsolat</a></nav>
+<nav aria-label="Fő menü"><a href="#szolg">Szolgáltatások</a><a href="#ajanlat">Árajánlat</a><a href="#terkep">Kapcsolat</a></nav>
 </div>
 </header>
 
@@ -279,38 +279,10 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </style>
 <div class="tk" aria-hidden="true"><div id="tk">MOTOR · VÁLTÓ · FÉKCSERE · FUTÓMŰ · FUTÓSZÖG · KLÍMA · AKKUMULÁTOR · DIAGNOSZTIKA · MOTOR · VÁLTÓ · FÉKCSERE · FUTÓMŰ · FUTÓSZÖG · KLÍMA · AKKUMULÁTOR · DIAGNOSZTIKA ·</div></div>
 
-
-
 <style>
-.sec{padding:88px 0}
-#menet{background:var(--card);border-bottom:1px solid var(--line)}
-.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
-.rail{position:absolute;left:0;right:0;top:22px;height:3px;background:var(--line)}
-.rail i{display:block;height:100%;background:var(--y);transform-origin:left;transform:scaleX(0)}
-.st{position:relative}.st b{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--a);color:var(--y);font-weight:800;font-stretch:125%;margin-bottom:16px;border:3px solid var(--y)}
-.st h3{font-size:22px;margin-bottom:8px}.st p{margin:0;color:var(--mut);max-width:34ch}
-@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}.rail{display:none}}
-</style>
-<section class="sec" id="menet">
-<div class="wrap">
-<p class="lab">Hogyan dolgozunk</p>
-<h2 class="rv">Nincs meglepetés <em>a számlán.</em></h2>
-<div class="steps"><div class="rail"><i id="rail"></i></div>
-<div class="st rv"><b>1</b><h3>Időpont</h3><p>Hívjon vagy írjon, és megbeszéljük, mikor hozza az autót.</p></div>
-<div class="st rv"><b>2</b><h3>Átvizsgálás és ár</h3><p>Megnézzük, mit találtunk, és elmondjuk, mennyibe kerül. Pluszmunkát csak az Ön engedélyével végzünk.</p></div>
-<div class="st rv"><b>3</b><h3>Kész, szólunk</h3><p>SMS-ben jelezzük, amikor elviheti, a végösszeggel együtt.</p></div>
-</div>
-</div>
-</section>
-
-
-
-<style>
-.band{background:var(--a);color:var(--w);padding:56px 0}.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.band h2 em{color:var(--y)}
 footer{background:#141414;color:#b5b5b0;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 </style>
-<section class="band" id="kapcs"><div class="wrap"><h2 class="rv">Kérdése van? <em>Írjon nekünk.</em></h2><a class="btn hb wa" href="#kapcs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>WhatsApp</a></div></section>
 <footer><div class="wrap"><span class="logo"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></span><span>GABOS GNG AUTOSERVICE SRL · CUI 30450520 · J2012000302194</span></div></footer>
 
 <script>
@@ -352,7 +324,7 @@ document.getElementById('ck').addEventListener('change',upd);upd();
 qsend.addEventListener('click',e=>{let first=null;for(const[id,ok]of req){const el=qs(id),f=el.closest('.f');if(!ok(el.value)){f.classList.add('bad');first=first||el}}if(first){e.preventDefault();first.focus();first.scrollIntoView({block:'center',behavior:'smooth'})}else upd()});
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
-const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),tk=$('tk'),rail=$('rail'),men=$('menet'),scn=$('scn'),set=$('set'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff'),arms=$('arms'),cap2=$('cap2');
+const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),tk=$('tk'),scn=$('scn'),set=$('set'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff'),arms=$('arms'),cap2=$('cap2');
 const board=$('board'),ics=[...document.querySelectorAll('#ck .ic')],icws=[...document.querySelectorAll('#ck .icw')];
 const pts=[...pw.children],slots=[...sg.querySelectorAll('.slot')],whr=[...carw.querySelectorAll('.whr')];
 const cl=v=>Math.min(1,Math.max(0,v)),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,sm=t=>t*t*(3-2*t),eo=t=>1-Math.pow(1-t,3);
@@ -426,7 +398,6 @@ const w=icws[i].getBoundingClientRect(),r=slots[i].getBoundingClientRect(),e=eas
 const k=Math.min(r.width/w.width,r.height/w.height);const ox=r.left+(r.width-w.width*k)/2-w.left,oy=r.top+(r.height-w.height*k)/2-w.top;
 ic.style.opacity=1;ic.style.transform=`translate(${(ox*(1-e)).toFixed(1)}px,${(oy*(1-e)).toFixed(1)}px) scale(${(k+(1-k)*e).toFixed(4)})`;});
 if(!rm)tk.style.transform=`translateX(${-(scrollY*.35%1400).toFixed(1)}px)`;
-const r2=men.getBoundingClientRect();rail.style.transform=`scaleX(${rm?1:cl((innerHeight*.8-r2.top)/(r2.height*.7)).toFixed(3)})`;
 }
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(draw)}},{passive:true});
 addEventListener('resize',draw);document.fonts&&document.fonts.ready.then(draw);draw();
