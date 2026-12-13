@@ -46,9 +46,9 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </header>
 
 <style>
-#xp{position:relative;height:900vh;background:var(--a);color:var(--w)}
-#szolg{position:absolute;left:0;top:calc(360vh + 29px);height:1px;width:1px}
-#terkep{position:absolute;left:0;top:calc(784vh + 62px);height:1px;width:1px}
+#xp{position:relative;height:800vh;background:var(--a);color:var(--w)}
+#szolg{position:absolute;left:0;top:calc(679vh + 62px);height:1px;width:1px}
+#terkep{position:absolute;left:0;top:calc(301vh + 28px);height:1px;width:1px}
 .stg{position:sticky;top:64px;height:calc(100vh - 64px);min-height:540px;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 72%,#2d2d2b 0,#1E1E1E 70%)}
 .intro{position:absolute;left:0;right:0;top:7%;text-align:center;padding:0 20px;z-index:3}
 .intro h1{font-size:clamp(34px,5.2vw,60px);margin:0 auto 16px;max-width:16ch}.intro h1 em{color:var(--y)}
@@ -68,23 +68,25 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 .sv h3{font-size:20px;font-stretch:112%}
 .sv p{margin:4px 0 0;font-size:14px;color:#b5b5b0}
 .sv span{margin-top:6px;font-size:14px;font-weight:600;color:var(--y)}
-.scn{position:absolute;inset:0;z-index:1;opacity:0}
+.scn{position:absolute;inset:0;z-index:1}
 .sky{position:absolute;left:0;bottom:15%;width:300%;height:24%}
 .road{position:absolute;left:0;right:0;bottom:0;height:15%;background:#2a2a28;border-top:3px solid #3d3d39}
 .road i{position:absolute;left:0;right:0;top:46%;height:5px;background:repeating-linear-gradient(90deg,var(--y) 0 48px,transparent 48px 96px)}
 .cap2{position:absolute;left:0;right:0;top:12%;text-align:center;z-index:3;opacity:0;color:var(--w);font-size:clamp(30px,4.6vw,54px);padding:0 20px}.cap2 em{color:var(--y)}
 .world{position:absolute;inset:0;z-index:2;pointer-events:none}
-.gar{position:absolute;left:0;bottom:0;width:300px;z-index:1}.gf{z-index:3}
+.set{position:absolute;inset:0;z-index:2}
+.skip{display:inline-block;margin-top:16px;color:#b5b5b0;font-size:14px}.skip:hover{color:var(--y)}
+.gar{position:absolute;left:0;bottom:0;width:300px;z-index:1}.gf{z-index:3}.gar{will-change:transform}
 .gar svg{display:block;width:100%;height:auto}
-.mp{position:absolute;inset:0;z-index:5;opacity:0;pointer-events:none;max-width:1240px;margin:0 auto;padding:24px 20px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:center}
+.mp{position:absolute;right:4%;top:50%;width:min(460px,40vw);z-index:5;opacity:0;pointer-events:none;background:#1b1b1a;border:1px solid #3a3a36;border-radius:8px;padding:18px;transform:translateY(-50%)}
 .mp.live{pointer-events:auto}
-.mp svg{display:block;width:100%;height:auto;max-height:calc(100vh - 140px);border-radius:6px;border:1px solid #3a3a36}
-.mc h2{color:var(--w);margin-bottom:18px}.mc h2 em{color:var(--y)}
-.mc dl{margin:0 0 22px;display:grid;gap:12px}.mc dt{font-size:14px;color:var(--y);font-weight:600}.mc dd{margin:2px 0 0;font-size:20px;font-weight:600}
-.mc .cap{font-size:13px;color:#8d8d88;margin:14px 0 0}
+.mp svg{display:block;width:100%;height:auto;aspect-ratio:1100/660;max-height:30vh;border-radius:6px;border:1px solid #3a3a36;margin-bottom:16px}
+.mc h2{color:var(--w);margin-bottom:14px;font-size:clamp(26px,3vw,36px)}.mc h2 em{color:var(--y)}
+.mc dl{margin:0 0 18px;display:grid;gap:10px}.mc dt{font-size:14px;color:var(--y);font-weight:600}.mc dd{margin:2px 0 0;font-size:18px;font-weight:600}
+.mc .cap{font-size:13px;color:#8d8d88;margin:12px 0 0}
 .pin{transform-origin:620px 348px;transform-box:view-box;animation:pl 1.8s ease-out infinite}
 @keyframes pl{0%{transform:scale(.4);opacity:.8}100%{transform:scale(2.2);opacity:0}}
-@media(max-width:760px){.mp{grid-template-columns:minmax(0,1fr);align-content:start;gap:12px;padding-top:14px}.mp svg{max-height:38vh}.mc h2{font-size:26px;margin-bottom:10px}.mc dd{font-size:17px}.mc dl{gap:6px;margin-bottom:12px}}
+@media(max-width:760px){.mp{left:12px;right:12px;top:12px;width:auto;padding:14px}.mp svg{max-height:20vh;margin-bottom:10px}.mc h2{font-size:24px;margin-bottom:8px}.mc dd{font-size:16px}.mc dl{gap:4px;margin-bottom:12px}.mc .cap{display:none}}
 .pt{position:absolute;left:0;top:0;z-index:4;pointer-events:none;opacity:0;will-change:transform}
 .pt svg{display:block;width:100%;height:100%}
 @media(max-width:760px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:10px}.sv{padding:10px 12px}.sv h3{font-size:16px}.sv p,.sv span{display:none}.slot{margin-bottom:6px}.carw{width:min(94vw,max(280px,calc((100vh - 420px)*2.3)))}}
@@ -96,6 +98,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <h1 id="top">Ismerjük az autója <em>minden darabját.</em></h1>
 <p>Átnézzük, elmondjuk, mit találtunk, és csak az Ön engedélyével javítunk.</p>
 <div class="ib"><a class="btn hb wa" href="#kapcs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg>Időpontot kérek</a></div>
+<a class="skip" href="#szolg">Ugrás a szolgáltatásokra ↓</a>
 </div>
 
 <h2 class="cap2" id="cap2" aria-hidden="true">Hozza be, <em>megnézzük.</em></h2>
@@ -103,6 +106,9 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <div class="scn" id="scn" aria-hidden="true">
 <svg class="sky" id="sky" viewBox="0 0 1800 200" preserveAspectRatio="none"><path fill="#2a2a28" d="M0,200 L0,120 L60,120 L60,80 L110,80 L110,130 L170,130 L170,60 L230,60 L230,110 L300,110 L300,140 L380,140 L380,90 L420,90 L420,50 L470,50 L470,120 L560,120 L560,100 L620,100 L620,140 L700,140 L700,70 L760,70 L760,130 L840,130 L840,110 L900,110 L900,120 L960,120 L960,80 L1010,80 L1010,130 L1070,130 L1070,60 L1130,60 L1130,110 L1200,110 L1200,140 L1280,140 L1280,90 L1320,90 L1320,50 L1370,50 L1370,120 L1460,120 L1460,100 L1520,100 L1520,140 L1600,140 L1600,70 L1660,70 L1660,130 L1740,130 L1740,110 L1800,110 L1800,200 Z"/></svg>
 <div class="road"><i id="dash"></i></div>
+
+</div>
+<div class="set" id="set">
 <div class="gar" id="garb"><svg viewBox="0 0 400 260">
 <rect x="10" y="74" width="380" height="176" fill="#242422"/>
 <path d="M50,76 L50,248 M90,76 L90,248 M130,76 L130,248 M170,76 L170,248 M210,76 L210,248 M250,76 L250,248 M290,76 L290,248 M330,76 L330,248" stroke="#2b2b29" stroke-width="2"/>
@@ -110,11 +116,11 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <rect x="75" y="80" width="30" height="5" rx="2" fill="#F4F4F2"/><rect x="185" y="80" width="30" height="5" rx="2" fill="#F4F4F2"/><rect x="295" y="80" width="30" height="5" rx="2" fill="#F4F4F2"/>
 <rect x="250" y="100" width="108" height="46" rx="2" fill="#2f2f2c"/><path d="M262,108 L262,138 M274,110 L274,136 M286,108 L286,140 M300,112 L300,134 M314,108 L314,138 M328,110 L328,136 M342,108 L342,140" stroke="#7d7d78" stroke-width="3" stroke-linecap="round"/>
 <rect x="120" y="150" width="9" height="98" fill="#FFC300"/><rect x="300" y="150" width="9" height="98" fill="#FFC300"/><rect x="112" y="244" width="25" height="5" fill="#8f6c00"/><rect x="292" y="244" width="25" height="5" fill="#8f6c00"/>
+<g id="arms"><rect x="113" y="224" width="23" height="18" rx="2" fill="#d9a600"/><rect x="293" y="224" width="23" height="18" rx="2" fill="#d9a600"/><rect x="134" y="233" width="48" height="6" rx="2" fill="#8f6c00"/><rect x="247" y="233" width="48" height="6" rx="2" fill="#8f6c00"/><rect x="176" y="229" width="12" height="5" rx="1" fill="#3b3b38"/><rect x="241" y="229" width="12" height="5" rx="1" fill="#3b3b38"/></g>
 <rect x="10" y="248" width="380" height="4" fill="#3d3d39"/>
 <rect x="370" y="74" width="20" height="176" fill="#3a3a36"/>
 <polygon points="0,78 200,22 400,78" fill="#1b1b1a" stroke="#FFC300" stroke-width="3" stroke-linejoin="round"/>
 </svg></div>
-</div>
 <div class="carw" id="carw">
 <svg id="car" viewBox="0 0 1000 420" overflow="visible" role="img" aria-label="Sárga személyautó oldalnézetből">
 <defs>
@@ -155,6 +161,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <g id="sgon" opacity="0"><rect x="144" y="26" width="112" height="52" rx="8" fill="none" stroke="#FFC300" stroke-width="10" opacity=".22"/><rect x="150" y="32" width="100" height="40" rx="4" fill="#1E1E1E" stroke="#FFC300" stroke-width="2.5"/><text x="200" y="53" text-anchor="middle" dominant-baseline="central" font-family="Archivo" font-weight="800" font-size="26" style="font-stretch:112%"><tspan fill="#F4F4F2">G</tspan><tspan fill="#FFC300">N</tspan><tspan fill="#F4F4F2">G</tspan></text></g>
 </svg></div>
 </div>
+</div>
 
 <div class="menu" id="menu">
 <h2>Mivel <em>foglalkozunk?</em></h2>
@@ -162,7 +169,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </div>
 
 <div class="mp" id="mp">
-<svg id="msvg" viewBox="120 60 1100 660" role="img" aria-label="Térkép: a GNG Autoservice a Strada Pescarilor 4. alatt, Gyergyószentmiklóson">
+<svg id="msvg" viewBox="120 60 1100 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Térkép: a GNG Autoservice a Strada Pescarilor 4. alatt, Gyergyószentmiklóson">
 <rect x="120" y="60" width="1100" height="660" fill="#232321"/>
 <g fill="#2b2b28"><path d="M340,300 L580,320 L585,455 L400,505 Z"/><path d="M830,585 C900,560 1060,570 1080,600 C1090,660 1060,735 980,740 C900,745 840,720 830,680 Z"/><path d="M230,470 L330,440 L350,540 L250,560 Z"/></g>
 <g fill="#292926"><rect x="660" y="160" width="60" height="40" rx="3"/><rect x="740" y="190" width="40" height="70" rx="3"/><rect x="810" y="180" width="70" height="40" rx="3"/><rect x="660" y="380" width="50" height="30" rx="3"/><rect x="980" y="400" width="70" height="40" rx="3"/><rect x="1000" y="520" width="80" height="40" rx="3"/><rect x="600" y="540" width="60" height="50" rx="3"/><rect x="700" y="600" width="80" height="40" rx="3"/><rect x="420" y="560" width="40" height="60" rx="3"/><rect x="200" y="190" width="70" height="50" rx="3"/><rect x="420" y="150" width="60" height="70" rx="3"/><rect x="900" y="250" width="40" height="60" rx="3"/></g>
@@ -277,28 +284,11 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </section>
 
 <style>
-#kapcs{background:var(--a);color:var(--w)}
-#kapcs .lab{color:#b5b5b0}#kapcs h2 em{color:var(--y)}
-.kg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px}
-.kb{border:1px solid #3a3a36;border-radius:6px;padding:24px}
-.kb h3{font-size:16px;font-stretch:100%;font-weight:600;color:var(--y);margin-bottom:8px}
-.kb p{margin:0;font-size:20px;font-weight:600}
-.kc{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
+.band{background:var(--a);color:var(--w);padding:56px 0}.band .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.band h2 em{color:var(--y)}
 footer{background:#141414;color:#b5b5b0;padding:28px 0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
 </style>
-<section class="sec" id="kapcs">
-<div class="wrap">
-<p class="lab">Kapcsolat</p>
-<h2 class="rv">Hozza be, <em>megnézzük.</em></h2>
-<div class="kg">
-<div class="kb rv"><h3>Telefon</h3><p>[TELEFONSZÁM]</p></div>
-<div class="kb rv"><h3>Cím</h3><p>Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)</p></div>
-<div class="kb rv"><h3>Nyitvatartás</h3><p>Hétfő–Péntek 9:00–17:00</p></div>
-</div>
-<div class="kc"><a class="btn hb" href="tel:[TELEFONSZÁM]">Hívjon most: [TELEFONSZÁM]</a></div>
-</div>
-</section>
+<section class="band" id="kapcs"><div class="wrap"><h2 class="rv">Kérdése van? <em>Írjon nekünk.</em></h2><a class="btn hb wa" href="#kapcs"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>WhatsApp</a></div></section>
 <footer><div class="wrap"><span class="logo"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></span><span>Gabos Service · [CÉGADATOK]</span></div></footer>
 
 <script>
@@ -326,63 +316,66 @@ document.getElementById('route').href='https://www.google.com/maps/dir/?api=1&de
 document.getElementById('route').target='_blank';
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $=id=>document.getElementById(id);
-const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),tk=$('tk'),rail=$('rail'),men=$('menet'),scn=$('scn'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),msvg=$('msvg'),mc=$('mc'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff');
+const xp=$('xp'),stg=$('stg'),intro=$('intro'),carw=$('carw'),body=$('body'),menu=$('menu'),hint=$('hint'),tk=$('tk'),rail=$('rail'),men=$('menet'),scn=$('scn'),set=$('set'),garb=$('garb'),garf=$('garf'),sky=$('sky'),dash=$('dash'),mp=$('mp'),world=$('world'),lights=$('lights'),lit=$('lit'),shut=$('shut'),fac=$('fac'),sgon=$('sgon'),sgoff=$('sgoff'),arms=$('arms'),cap2=$('cap2');
 const pts=[...pw.children],slots=[...sg.querySelectorAll('.slot')],whr=[...carw.querySelectorAll('.whr')];
 const cl=v=>Math.min(1,Math.max(0,v)),ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,sm=t=>t*t*(3-2*t),eo=t=>1-Math.pow(1-t,3);
 const seg=(P,a,b)=>cl((P-a)/(b-a));
+const flick=x=>x>=1?1:((x>.1&&x<.25)||(x>.4&&x<.5)||x>.65)?1:0;
 let tick=false;
 function draw(){
 tick=false;
 const tot=xp.offsetHeight-stg.offsetHeight;
 let P=cl(-xp.getBoundingClientRect().top/Math.max(1,tot));
-if(rm)P=P<.25?0:P<.6?.45:1;
-const p=cl(P/.42);
-intro.style.opacity=1-cl(p/.12);intro.style.transform=`translateY(${-50*cl(p/.12)}px)`;
-hint.style.opacity=p>.03?0:1;
-const back=seg(P,.48,.58);
-let bo=(1-cl((p-.1)/.22)*.8)*(1-cl((p-.34)/.14));
-if(P>.48)bo=seg(P,.53,.61);
-body.style.opacity=bo;
-const mo=cl((p-.7)/.16)*(1-seg(P,.47,.51));menu.style.opacity=mo;menu.classList.toggle('live',mo>.9);
-const sw=stg.clientWidth,sh=stg.clientHeight,W=carw.offsetWidth;
+if(rm)P=P<.2?0:P<.7?.43:1;
+const sw=stg.clientWidth,sh=stg.clientHeight,W=carw.offsetWidth,mob=sw<760;
 const sc=Math.min(.55,.55*sw/(1.65*W)),Wc=W*sc,Wg=Wc*1.65,Hg=Wg*.65,Hc=Wc*.42;
 const gxf=sw-Wg-sw*.04,door=gxf+Wg*.06;
-const cs=Math.min(sw*.24,door-Wc/2-12),cf=gxf+Wg*.55;
-const u1=ease(seg(P,.62,.66)),u2=sm(seg(P,.64,.74)),u3=eo(seg(P,.74,.80));
-const scl=1-(1-sc)*u1;
-const cx=sw/2+u1*(cs-sw/2)+u3*(cf-cs);
-const ty=-30*cl((p-.3)/.3)*(1-back);
-carw.style.transform=`translateX(calc(-50% + ${(cx-sw/2).toFixed(1)}px)) translateY(${ty.toFixed(1)}px) scale(${scl.toFixed(4)})`;
-const pan=sw+20-gxf,gx=sw+20-pan*u2;
+const cs=Math.min(sw*.3,door-Wc/2-14),cf=gxf+Wg*.55;
+intro.style.opacity=1-seg(P,0,.05);intro.style.transform=`translateY(${-50*seg(P,0,.05)}px)`;
+hint.style.opacity=P>.01?0:1;
+cap2.style.opacity=(seg(P,.08,.12)*(1-seg(P,.22,.26))).toFixed(3);
+// drive to the garage
+const uS=ease(seg(P,.06,.22)),uD=eo(seg(P,.06,.26));
+const scl=1-(1-sc)*uS;
+const pre=sw*.5,pan=sw+20-gxf,D=(pan+pre)*uD;
+const gx=sw+20-Math.min(pan,Math.max(0,D-pre));
+const u3=eo(seg(P,.54,.62));
+const cx=sw/2+(cs-sw/2)*ease(seg(P,.06,.22))+(cf-cs)*u3;
+const L=Hg*.1,lf=ease(seg(P,.66,.74));
+carw.style.transform=`translateX(calc(-50% + ${(cx-sw/2).toFixed(1)}px)) translateY(${(-L*lf).toFixed(1)}px) scale(${scl.toFixed(4)})`;
 const gb=sh*.05+Hc*(32/420)-Hg*(10/260);
 for(const g of [garb,garf]){g.style.width=Wg+'px';g.style.bottom=gb+'px';g.style.transform=`translateX(${gx.toFixed(1)}px)`}
-const dist=pan*u2+(cf-cs)*u3+Math.abs(cs-sw/2)*u1;
+arms.setAttribute('transform',`translate(0 ${(-26*lf).toFixed(2)})`);
+const dist=D+Math.abs(cs-sw/2)*ease(seg(P,.06,.22))+(cf-cs)*u3;
 const ang=dist/(66*W/1000*scl)*57.3;whr.forEach(g=>g.setAttribute('transform',`rotate(${ang.toFixed(1)})`));
-scn.style.opacity=seg(P,.6,.65);garf.style.opacity=seg(P,.6,.65);
-lights.setAttribute('opacity',(seg(P,.62,.66)*(1-seg(P,.80,.82))).toFixed(3));
-lit.setAttribute('opacity',seg(P,.70,.73).toFixed(3));
-const open=ease(seg(P,.69,.73))*(1-ease(seg(P,.80,.83)));
+sky.style.transform=`translateX(${(-D*.3).toFixed(1)}px)`;
+dash.style.backgroundPosition=`${(-D).toFixed(1)}px 0`;
+// lights, door, sign
+lights.setAttribute('opacity',(seg(P,.02,.06)*(1-seg(P,.62,.64))).toFixed(3));
+const on=sm(seg(P,.25,.30));sgon.setAttribute('opacity',on.toFixed(3));sgoff.setAttribute('opacity',(1-on).toFixed(3));
+lit.setAttribute('opacity',seg(P,.51,.54).toFixed(3));
+const open=ease(seg(P,.50,.54))*(1-ease(seg(P,.63,.66)));
 shut.setAttribute('transform',`translate(0 ${(-120*open).toFixed(1)})`);
-fac.setAttribute('opacity',(1-.93*seg(P,.735,.775)).toFixed(3));
-const fx=seg(P,.825,.85),on=P>.85?1:((fx>.1&&fx<.25)||(fx>.4&&fx<.5)||fx>.65)?1:0;
-sgon.setAttribute('opacity',on);sgoff.setAttribute('opacity',1-on);
-sky.style.transform=`translateX(${(-pan*u2*.3).toFixed(1)}px)`;
-dash.style.backgroundPosition=`${(-pan*u2-Math.abs(cs-sw/2)*u1).toFixed(1)}px 0`;
-const zo=ease(seg(P,.86,.94));
-world.style.transformOrigin=`${(gxf+Wg*.5).toFixed(0)}px ${(sh-gb-Hg*.55).toFixed(0)}px`;
-world.style.transform=`scale(${(1-.9*zo).toFixed(4)})`;
-world.style.opacity=1-seg(P,.89,.93);
-const mz=ease(seg(P,.86,.95));mp.style.opacity=seg(P,.87,.92);mp.classList.toggle('live',P>.93);
-msvg.style.transformOrigin='45.45% 43.6%';msvg.style.transform=`scale(${(3.2-2.2*mz).toFixed(4)})`;
-mc.style.opacity=seg(P,.92,.96);
-$('cap2').style.opacity=(seg(P,.63,.68)*(1-seg(P,.84,.87))).toFixed(3);
-if(P<.62){
+fac.setAttribute('opacity',(1-.93*seg(P,.545,.585)).toFixed(3));
+// address step: zoom out, card in
+const zA=ease(seg(P,.28,.36))*(1-ease(seg(P,.46,.52)));
+const zs=mob?1:.6;
+set.style.transformOrigin=`0px ${(sh*.95).toFixed(0)}px`;
+set.style.transform=`scale(${(1-(1-zs)*zA).toFixed(4)})`;
+const cA=seg(P,.30,.36)*(1-seg(P,.46,.50));
+mp.style.opacity=cA.toFixed(3);mp.classList.toggle('live',cA>.9);
+mp.style.transform=mob?`translateY(${((1-cA)*-20).toFixed(1)}px)`:`translate(${((1-cA)*40).toFixed(1)}px,-50%)`;
+// x-ray and explode into the menu
+const wo=1-seg(P,.82,.88);world.style.opacity=wo;
+body.style.opacity=(1-.8*seg(P,.74,.80)).toFixed(3);
+const mo=seg(P,.86,.93);menu.style.opacity=mo;menu.classList.toggle('live',mo>.9);
+if(P>.72){
 const sr=stg.getBoundingClientRect(),cr=carw.getBoundingClientRect(),k=cr.width/1000;
 pts.forEach((el,i)=>{
 const s=S[i].s,a={x:cr.left-sr.left+s[0]*k,y:cr.top-sr.top+s[1]*k,w:s[2]*k,h:s[3]*k};
 const r=slots[i].getBoundingClientRect(),b={x:r.left-sr.left,y:r.top-sr.top,w:r.width,h:r.height};
-const t=ease(cl((p-.3-i*.022)/.42))*(1-ease(cl((P-.48-i*.01)/.09)));
-el.style.opacity=cl((p-.1)/.14)*(1-seg(P,.58,.615));
+const t=ease(seg(P,.78+i*.01,.90+i*.01));
+el.style.opacity=seg(P,.74,.79);
 el.style.width=(a.w+(b.w-a.w)*t)+'px';el.style.height=(a.h+(b.h-a.h)*t)+'px';
 el.style.transform=`translate(${a.x+(b.x-a.x)*t}px,${a.y+(b.y-a.y)*t}px) rotate(${Math.sin(t*Math.PI)*(i%2?8:-8)}deg)`;
 });
