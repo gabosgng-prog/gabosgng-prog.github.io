@@ -309,7 +309,7 @@ const sg=document.getElementById('sg'),pw=document.getElementById('parts');
 sg.innerHTML=S.map(s=>`<a class="sv wa" data-s="${s.n}" href="#kapcs"><div class="slot"></div><h3>${s.n}</h3><p>${s.d}</p><span>Időpont WhatsAppon →</span></a>`).join('');
 pw.innerHTML=S.map(s=>`<div class="pt" aria-hidden="true"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></div>`).join('');
 
-const WA='[WHATSAPP-SZÁM]';
+const WA='+40 754 530 902';
 for(const a of document.querySelectorAll('.wa')){const t=a.dataset.t||('Jó napot! Időpontot szeretnék kérni'+(a.dataset.s?': '+a.dataset.s:'')+'.');a.href='https://wa.me/'+WA.replace(/\D/g,'')+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
 const ADDR='Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)';
 document.getElementById('route').href='https://www.google.com/maps/dir/?api=1&destination=46.7188152,25.5981978';
