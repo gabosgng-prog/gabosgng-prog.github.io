@@ -35,13 +35,19 @@ header .wrap{display:flex;align-items:center;gap:20px;height:64px}
 nav{display:flex;gap:22px;margin-left:auto}
 nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:hover{color:var(--y)}
 .hb{background:var(--y);color:var(--a)}.hb:hover{background:#E6AF00}
-@media(max-width:860px){nav{display:none}.hb{margin-left:auto}}
+.lng{display:flex;border:1.5px solid #4a4a45;border-radius:6px;overflow:hidden;flex:none}
+.lng button{font:700 13px 'Archivo',Arial,sans-serif;letter-spacing:.04em;color:#d8d8d4;background:transparent;border:0;min-width:42px;min-height:36px;cursor:pointer}
+.lng button+button{border-left:1.5px solid #4a4a45}.lng button:hover{color:var(--y)}
+.lng button[aria-pressed=true]{background:var(--y);color:var(--a)}
+.lng button:focus-visible{outline:3px solid var(--y);outline-offset:-3px}
+@media(max-width:860px){nav{display:none}.lng{margin-left:auto}}
 @media(max-width:420px){.logo>span:last-child{display:none}}
 </style>
 <header>
 <div class="wrap">
-<a class="logo" href="#top" aria-label="GNG Autoservice, kezdőlap"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></a>
-<nav aria-label="Fő menü"><a href="#szolg">Szolgáltatások</a><a href="#urlap">Árajánlat</a><a href="#terkep">Kapcsolat</a></nav>
+<a class="logo" href="#top" data-i18n-aria="home" aria-label="GNG Autoservice, kezdőlap"><span class="bdg">G<b>N</b>G</span><span>AUTOSERVICE</span></a>
+<nav data-i18n-aria="navl" aria-label="Fő menü"><a href="#szolg" data-i18n="nav1">Szolgáltatások</a><a href="#urlap" data-i18n="nav2">Árajánlat</a><a href="#terkep" data-i18n="nav3">Kapcsolat</a></nav>
+<div class="lng" role="group" aria-label="Nyelv / Limba / Language"><button type="button" data-l="hu" lang="hu" aria-label="Magyar">HU</button><button type="button" data-l="ro" lang="ro" aria-label="Română">RO</button><button type="button" data-l="en" lang="en" aria-label="English">EN</button></div>
 </div>
 </header>
 
@@ -92,15 +98,15 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 @media(max-width:760px){.sg{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));gap:10px}.sv{padding:10px 12px}.sv h3{font-size:16px}.sv p,.sv span{display:none}.slot{margin-bottom:6px}.carw{width:min(94vw,max(280px,calc((100vh - 420px)*2.3)))}}
 @media(max-height:700px){.sv p{display:none}}
 </style>
-<section id="xp" aria-label="Bemutatkozás és szolgáltatások">
+<section id="xp" data-i18n-aria="xpl" aria-label="Bemutatkozás és szolgáltatások">
 <div class="stg" id="stg">
 <div class="intro" id="intro">
-<h1 id="top">Ismerjük az autója <em>minden darabját.</em></h1>
-<p>Átnézzük, elmondjuk, mit találtunk, és az Ön engedélyével javítunk.</p>
-<a class="skip" href="#szolg">Ugrás a szolgáltatásokra ↓</a>
+<h1 id="top" data-i18n="h1">Ismerjük az autója <em>minden darabját.</em></h1>
+<p data-i18n="lead">Átnézzük, elmondjuk, mit találtunk, és az Ön engedélyével javítunk.</p>
+<a class="skip" href="#szolg" data-i18n="skip">Ugrás a szolgáltatásokra ↓</a>
 </div>
 
-<h2 class="cap2" id="cap2" aria-hidden="true">Hozza be, <em>megnézzük.</em></h2>
+<h2 class="cap2" id="cap2" aria-hidden="true" data-i18n="cap2">Hozza be, <em>megnézzük.</em></h2>
 <div class="world" id="world">
 <div class="scn" id="scn" aria-hidden="true">
 <svg class="sky" id="sky" viewBox="0 0 1800 200" preserveAspectRatio="none"><path fill="#2a2a28" d="M0,200 L0,120 L60,120 L60,80 L110,80 L110,130 L170,130 L170,60 L230,60 L230,110 L300,110 L300,140 L380,140 L380,90 L420,90 L420,50 L470,50 L470,120 L560,120 L560,100 L620,100 L620,140 L700,140 L700,70 L760,70 L760,130 L840,130 L840,110 L900,110 L900,120 L960,120 L960,80 L1010,80 L1010,130 L1070,130 L1070,60 L1130,60 L1130,110 L1200,110 L1200,140 L1280,140 L1280,90 L1320,90 L1320,50 L1370,50 L1370,120 L1460,120 L1460,100 L1520,100 L1520,140 L1600,140 L1600,70 L1660,70 L1660,130 L1740,130 L1740,110 L1800,110 L1800,200 Z"/></svg>
@@ -121,7 +127,7 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <polygon points="0,78 200,22 400,78" fill="#1b1b1a" stroke="#FFC300" stroke-width="3" stroke-linejoin="round"/>
 </svg></div>
 <div class="carw" id="carw">
-<svg id="car" viewBox="0 0 1000 420" overflow="visible" role="img" aria-label="Sárga személyautó oldalnézetből">
+<svg id="car" viewBox="0 0 1000 420" overflow="visible" role="img" data-i18n-aria="carl" aria-label="Sárga személyautó oldalnézetből">
 <defs>
 <linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE27A"/><stop offset=".45" stop-color="#FFC300"/><stop offset="1" stop-color="#B98C00"/></linearGradient>
 <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4552"/><stop offset="1" stop-color="#0e1217"/></linearGradient>
@@ -163,12 +169,12 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 </div>
 
 <div class="menu" id="menu">
-<h2>Mivel <em>foglalkozunk?</em></h2>
+<h2 data-i18n="menuh">Mivel <em>foglalkozunk?</em></h2>
 <div class="sg" id="sg"></div>
 </div>
 
 <div class="mp" id="mp">
-<svg id="msvg" viewBox="120 60 1100 660" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Térkép: a GNG Autoservice a Strada Pescarilor 4. alatt, Gyergyószentmiklóson">
+<svg id="msvg" viewBox="120 60 1100 660" preserveAspectRatio="xMidYMid slice" role="img" data-i18n-aria="mapl" aria-label="Térkép: a GNG Autoservice a Strada Pescarilor 4. alatt, Gyergyószentmiklóson">
 <rect x="120" y="60" width="1100" height="660" fill="#232321"/>
 <g fill="#2b2b28"><path d="M340,300 L580,320 L585,455 L400,505 Z"/><path d="M830,585 C900,560 1060,570 1080,600 C1090,660 1060,735 980,740 C900,745 840,720 830,680 Z"/><path d="M230,470 L330,440 L350,540 L250,560 Z"/></g>
 <g fill="#292926"><rect x="660" y="160" width="60" height="40" rx="3"/><rect x="740" y="190" width="40" height="70" rx="3"/><rect x="810" y="180" width="70" height="40" rx="3"/><rect x="660" y="380" width="50" height="30" rx="3"/><rect x="980" y="400" width="70" height="40" rx="3"/><rect x="1000" y="520" width="80" height="40" rx="3"/><rect x="600" y="540" width="60" height="50" rx="3"/><rect x="700" y="600" width="80" height="40" rx="3"/><rect x="420" y="560" width="40" height="60" rx="3"/><rect x="200" y="190" width="70" height="50" rx="3"/><rect x="420" y="150" width="60" height="70" rx="3"/><rect x="900" y="250" width="40" height="60" rx="3"/></g>
@@ -203,14 +209,14 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 <rect x="652" y="264" width="214" height="48" rx="6" fill="#1E1E1E" stroke="#FFC300" stroke-width="2"/><text x="759" y="296" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="24" fill="#F4F4F2">GNG Autoservice</text>
 </svg>
 <div class="mc" id="mc">
-<h2>Itt találja <em>a műhelyt.</em></h2>
-<dl><div><dt>Cím</dt><dd>Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)</dd></div><div><dt>Nyitvatartás</dt><dd>Hétfő–Péntek 9:00–17:00</dd></div></dl>
-<div class="ib" style="justify-content:flex-start"><a class="btn hb" id="route" href="#kapcs">Útvonaltervezés</a></div>
-<p class="cap">Gyergyószentmiklós, a Belcina-patak mellett. Az Útvonaltervezés gomb a Google Térképen nyitja meg.</p>
+<h2 data-i18n="maph">Itt találja <em>a műhelyt.</em></h2>
+<dl><div><dt data-i18n="addr">Cím</dt><dd data-i18n="addrv">Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)</dd></div><div><dt data-i18n="hours">Nyitvatartás</dt><dd data-i18n="hoursv">Hétfő–Péntek 9:00–17:00</dd></div></dl>
+<div class="ib" style="justify-content:flex-start"><a class="btn hb" id="route" href="#kapcs" data-i18n="route">Útvonaltervezés</a></div>
+<p class="cap" data-i18n="mapcap">Gyergyószentmiklós, a Belcina-patak mellett. Az Útvonaltervezés gomb a Google Térképen nyitja meg.</p>
 </div>
 </div>
 <div id="parts"></div>
-<p class="hint" id="hint">Görgessen lefelé</p>
+<p class="hint" id="hint" data-i18n="hint">Görgessen lefelé</p>
 </div>
 <div id="szolg"></div><div id="terkep"></div><div id="vh8" style="position:absolute;left:0;top:0;width:0;height:800vh;visibility:hidden"></div>
 </section>
@@ -249,29 +255,29 @@ nav a{color:#d8d8d4;text-decoration:none;font-weight:600;font-size:15px}nav a:ho
 .send p{margin:0;font-size:13px;color:#5e5e5a;max-width:40ch}
 @media(max-width:700px){.board{padding:46px 8px 8px;border-radius:14px}.paper{padding:24px 14px 20px}.paper h3{margin:20px 0 10px;font-size:16px}.paper .why{font-size:15px}.ck{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.it{flex-direction:row;justify-content:flex-start;gap:8px;padding:6px 8px;text-align:left;font-size:13px;min-height:48px}.it .icw{flex:none;width:40px;height:30px}.it:has(input:checked)::after{top:2px;right:5px}.fg{gap:12px 10px;align-items:start}.f label{font-size:13px}.f label i{display:block}.f .hn{font-size:12px}.f input,.f select{padding:10px}.send .btn{width:100%}}
 </style>
-<section id="ajanlat" aria-label="Árajánlatkérés">
+<section id="ajanlat" data-i18n-aria="qal" aria-label="Árajánlatkérés">
 <div id="urlap" style="position:absolute;top:12px;left:0;width:1px;height:1px"></div>
 <div class="wrap">
 <div class="board" id="board">
 <svg class="clip" viewBox="0 0 220 74" aria-hidden="true"><path d="M80,34 A30,30 0 0 1 140,34" fill="none" stroke="#FFC300" stroke-width="14"/><circle cx="110" cy="14" r="5" fill="#2b2b29"/><rect x="8" y="30" width="204" height="40" rx="9" fill="#FFC300" stroke="#8f6c00" stroke-width="2"/><rect x="24" y="38" width="172" height="8" rx="4" fill="#FFE27A"/><circle cx="34" cy="56" r="5" fill="#8f6c00"/><circle cx="186" cy="56" r="5" fill="#8f6c00"/></svg>
 <div class="paper">
-<h2>Kérjen <em>pontos árat.</em></h2>
-<p class="why">Miért kérjük ezeket az adatokat? Ugyanaz a munka autónként nagyon eltérő áron jöhet ki, ezért nem adunk általános árat. Az Ön autójára mondunk pontos árat.</p>
-<h3>Mire kér árajánlatot?</h3>
+<h2 data-i18n="formh">Kérjen <em>pontos árat.</em></h2>
+<p class="why" data-i18n="why">Miért kérjük ezeket az adatokat? Ugyanaz a munka autónként nagyon eltérő áron jöhet ki, ezért nem adunk általános árat. Az Ön autójára mondunk pontos árat.</p>
+<h3 data-i18n="h3a">Mire kér árajánlatot?</h3>
 <div class="ck" id="ck"></div>
-<h3>Az autó adatai</h3>
+<h3 data-i18n="h3b">Az autó adatai</h3>
 <form class="fg" id="qf" novalidate>
-<div class="f"><label for="f-marka">Márka</label><input id="f-marka" autocomplete="off" placeholder="pl. Volkswagen"><span class="er">Írja be a márkát.</span></div>
-<div class="f"><label for="f-tipus">Típus</label><input id="f-tipus" autocomplete="off" placeholder="pl. Golf"><span class="er">Írja be a típust.</span></div>
-<div class="f"><label for="f-ev">Évjárat</label><input id="f-ev" inputmode="numeric" maxlength="4" placeholder="pl. 2014"><span class="er">Adjon meg egy évszámot, például 2014.</span></div>
-<div class="f"><label for="f-kw">Teljesítmény (kW)</label><input id="f-kw" inputmode="numeric" maxlength="4" placeholder="pl. 77"><span class="hn">A forgalmi engedély P.2 rovatában találja.</span><span class="er">Adja meg a teljesítményt kW-ban.</span></div>
-<div class="f"><label for="f-uz">Üzemanyag <i>(nem kötelező)</i></label><select id="f-uz"><option value="">Válasszon</option><option>Benzin</option><option>Dízel</option><option>Hibrid</option><option>Elektromos</option><option>Benzin + LPG</option></select></div>
-<div class="f"><label for="f-km">Kilométeróra-állás <i>(nem kötelező)</i></label><input id="f-km" inputmode="numeric" placeholder="pl. 185000"></div>
-<div class="f w"><label for="f-vin">Alvázszám (VIN) <i>(nem kötelező, de sokat segít)</i></label><input id="f-vin" maxlength="17" autocomplete="off" style="text-transform:uppercase" placeholder="17 karakter"><span class="hn">A forgalmi engedély E rovatában találja. Ezzel pontosan az Ön autójához való alkatrészt tudjuk keresni.</span></div>
-<div class="f w"><label for="f-le">Mi a gond, vagy milyen munkát szeretne? <i>(nem kötelező)</i></label><textarea id="f-le" rows="3" placeholder="pl. fékezéskor nyikorog elöl"></textarea></div>
-<div class="f w"><label for="f-nev">Név <i>(nem kötelező)</i></label><input id="f-nev" autocomplete="name"></div>
+<div class="f"><label for="f-marka" data-i18n="l_marka">Márka</label><input id="f-marka" autocomplete="off" data-i18n-ph="p_marka" placeholder="pl. Volkswagen"><span class="er" data-i18n="e_marka">Írja be a márkát.</span></div>
+<div class="f"><label for="f-tipus" data-i18n="l_tipus">Típus</label><input id="f-tipus" autocomplete="off" data-i18n-ph="p_tipus" placeholder="pl. Golf"><span class="er" data-i18n="e_tipus">Írja be a típust.</span></div>
+<div class="f"><label for="f-ev" data-i18n="l_ev">Évjárat</label><input id="f-ev" inputmode="numeric" maxlength="4" data-i18n-ph="p_ev" placeholder="pl. 2014"><span class="er" data-i18n="e_ev">Adjon meg egy évszámot, például 2014.</span></div>
+<div class="f"><label for="f-kw" data-i18n="l_kw">Teljesítmény (kW)</label><input id="f-kw" inputmode="numeric" maxlength="4" data-i18n-ph="p_kw" placeholder="pl. 77"><span class="hn" data-i18n="h_kw">A forgalmi engedély P.2 rovatában találja.</span><span class="er" data-i18n="e_kw">Adja meg a teljesítményt kW-ban.</span></div>
+<div class="f"><label for="f-uz" data-i18n="l_uz">Üzemanyag <i>(nem kötelező)</i></label><select id="f-uz"><option value="" data-i18n="o0">Válasszon</option><option data-i18n="o1">Benzin</option><option data-i18n="o2">Dízel</option><option data-i18n="o3">Hibrid</option><option data-i18n="o4">Elektromos</option><option data-i18n="o5">Benzin + LPG</option></select></div>
+<div class="f"><label for="f-km" data-i18n="l_km">Kilométeróra-állás <i>(nem kötelező)</i></label><input id="f-km" inputmode="numeric" data-i18n-ph="p_km" placeholder="pl. 185000"></div>
+<div class="f w"><label for="f-vin" data-i18n="l_vin">Alvázszám (VIN) <i>(nem kötelező, de sokat segít)</i></label><input id="f-vin" maxlength="17" autocomplete="off" style="text-transform:uppercase" data-i18n-ph="p_vin" placeholder="17 karakter"><span class="hn" data-i18n="h_vin">A forgalmi engedély E rovatában találja. Ezzel pontosan az Ön autójához való alkatrészt tudjuk keresni.</span></div>
+<div class="f w"><label for="f-le" data-i18n="l_le">Mi a gond, vagy milyen munkát szeretne? <i>(nem kötelező)</i></label><textarea id="f-le" rows="3" data-i18n-ph="p_le" placeholder="pl. fékezéskor nyikorog elöl"></textarea></div>
+<div class="f w"><label for="f-nev" data-i18n="l_nev">Név <i>(nem kötelező)</i></label><input id="f-nev" autocomplete="name"></div>
 </form>
-<div class="send"><a class="btn" id="qsend" href="#ajanlat" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>Árajánlatot kérek WhatsAppon</a><p>A gomb megnyitja a WhatsAppot a kitöltött adatokkal, Ön csak elküldi.</p></div>
+<div class="send"><a class="btn" id="qsend" href="#ajanlat" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" style="margin-right:8px" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg><span data-i18n="send">Árajánlatot kérek WhatsAppon</span></a><p data-i18n="sendp">A gomb megnyitja a WhatsAppot a kitöltött adatokkal, Ön csak elküldi.</p></div>
 </div>
 </div>
 </div>
@@ -300,9 +306,9 @@ const S=[
 {n:'Diagnosztika',d:'Hibakód-olvasás, hibakeresés',s:[606,214,70,52],vb:'0 0 120 90',g:`<rect x="6" y="8" width="64" height="76" rx="8" fill="#2b2b2b" stroke="#6b6b67" stroke-width="2"/><rect x="14" y="16" width="48" height="34" rx="3" fill="#0e1217"/><path d="M17,38 L27,38 L31,26 L37,44 L42,32 L47,38 L59,38" fill="none" stroke="#FFC300" stroke-width="2"/><circle cx="26" cy="66" r="6" fill="#FFC300"/><circle cx="50" cy="66" r="6" fill="#6b6b67"/><path d="M70,46 C90,46 88,70 100,70" fill="none" stroke="#3b3b38" stroke-width="4"/><path d="M98,60 L116,60 L112,80 L102,80 Z" fill="#5d6166"/>`}
 ];
 const sg=document.getElementById('sg'),pw=document.getElementById('parts');
-sg.innerHTML=S.map((s,i)=>`<a class="sv" data-i="${i}" href="#urlap"><div class="slot"></div><h3>${s.n}</h3><p>${s.d}</p><span>Árajánlatot kérek →</span></a>`).join('');
+sg.innerHTML=S.map((s,i)=>`<a class="sv" data-i="${i}" href="#urlap"><div class="slot"></div><h3 data-sn="${i}">${s.n}</h3><p data-sd="${i}">${s.d}</p><span data-i18n="cta">Árajánlatot kérek →</span></a>`).join('');
 const ck=document.getElementById('ck');
-ck.innerHTML=S.map((s,i)=>`<label class="it"><input type="checkbox" value="${s.n}" id="c${i}"><span class="icw"><span class="ic"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></span></span>${s.n}</label>`).join('');
+ck.innerHTML=S.map((s,i)=>`<label class="it"><input type="checkbox" value="${s.n}" id="c${i}"><span class="icw"><span class="ic"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></span></span><span data-sn="${i}">${s.n}</span></label>`).join('');
 for(const a of sg.querySelectorAll('.sv'))a.addEventListener('click',()=>{const c=document.getElementById('c'+a.dataset.i);if(c){c.checked=true;upd()}});
 pw.innerHTML=S.map(s=>`<div class="pt" aria-hidden="true"><svg viewBox="${s.vb}" preserveAspectRatio="xMidYMid meet">${s.g}</svg></div>`).join('');
 const rb=document.getElementById('board'),rp=rb.querySelector('.paper');
@@ -315,8 +321,74 @@ const ffg=document.createElement('div');ffg.className='fg';fp.appendChild(ffg);
 [...rp.querySelectorAll('#qf .f')].slice(0,4).forEach(n=>ffg.appendChild(n.cloneNode(true)));
 fb.querySelectorAll('[id]').forEach(n=>n.removeAttribute('id'));fb.querySelectorAll('[for]').forEach(n=>n.removeAttribute('for'));
 fb.querySelectorAll('input,select,textarea').forEach(n=>{n.disabled=true;n.tabIndex=-1;n.removeAttribute('placeholder')});
-fb.querySelectorAll('.hn,.er').forEach(n=>n.remove());
+fb.querySelectorAll('.hn,.er').forEach(n=>n.remove());fb.querySelectorAll('[data-i18n-ph]').forEach(n=>n.removeAttribute('data-i18n-ph'));
 document.getElementById('stg').appendChild(fb);
+
+const T={
+hu:{title:'GNG Autoservice – autószerviz, Gyergyószentmiklós',home:'GNG Autoservice, kezdőlap',navl:'Fő menü',nav1:'Szolgáltatások',nav2:'Árajánlat',nav3:'Kapcsolat',
+h1:'Ismerjük az autója <em>minden darabját.</em>',lead:'Átnézzük, elmondjuk, mit találtunk, és az Ön engedélyével javítunk.',skip:'Ugrás a szolgáltatásokra ↓',hint:'Görgessen lefelé',
+cap2:'Hozza be, <em>megnézzük.</em>',xpl:'Bemutatkozás és szolgáltatások',carl:'Sárga személyautó oldalnézetből',
+mapl:'Térkép: a GNG Autoservice a Strada Pescarilor 4. alatt, Gyergyószentmiklóson',maph:'Itt találja <em>a műhelyt.</em>',addr:'Cím',addrv:'Strada Pescarilor 4, 535500 Gheorgheni (Gyergyószentmiklós)',hours:'Nyitvatartás',hoursv:'Hétfő–Péntek 9:00–17:00',route:'Útvonaltervezés',mapcap:'Gyergyószentmiklós, a Belcina-patak mellett. Az Útvonaltervezés gomb a Google Térképen nyitja meg.',
+menuh:'Mivel <em>foglalkozunk?</em>',cta:'Árajánlatot kérek →',qal:'Árajánlatkérés',formh:'Kérjen <em>pontos árat.</em>',
+why:'Miért kérjük ezeket az adatokat? Ugyanaz a munka autónként nagyon eltérő áron jöhet ki, ezért nem adunk általános árat. Az Ön autójára mondunk pontos árat.',
+h3a:'Mire kér árajánlatot?',h3b:'Az autó adatai',
+l_marka:'Márka',l_tipus:'Típus',l_ev:'Évjárat',l_kw:'Teljesítmény (kW)',l_uz:'Üzemanyag <i>(nem kötelező)</i>',l_km:'Kilométeróra-állás <i>(nem kötelező)</i>',l_vin:'Alvázszám (VIN) <i>(nem kötelező, de sokat segít)</i>',l_le:'Mi a gond, vagy milyen munkát szeretne? <i>(nem kötelező)</i>',l_nev:'Név <i>(nem kötelező)</i>',
+p_marka:'pl. Volkswagen',p_tipus:'pl. Golf',p_ev:'pl. 2014',p_kw:'pl. 77',p_km:'pl. 185000',p_vin:'17 karakter',p_le:'pl. fékezéskor nyikorog elöl',
+e_marka:'Írja be a márkát.',e_tipus:'Írja be a típust.',e_ev:'Adjon meg egy évszámot, például 2014.',e_kw:'Adja meg a teljesítményt kW-ban.',
+h_kw:'A forgalmi engedély P.2 rovatában találja.',h_vin:'A forgalmi engedély E rovatában találja. Ezzel pontosan az Ön autójához való alkatrészt tudjuk keresni.',
+o0:'Válasszon',o1:'Benzin',o2:'Dízel',o3:'Hibrid',o4:'Elektromos',o5:'Benzin + LPG',
+send:'Árajánlatot kérek WhatsAppon',sendp:'A gomb megnyitja a WhatsAppot a kitöltött adatokkal, Ön csak elküldi.',
+sn:['Motor','Váltó','Fékcsere','Futómű','Futószög','Klíma','Akkumulátor','Diagnosztika'],
+sd:['Javítás, vezérlés, olajcsere','Váltójavítás, kuplungcsere','Betét, tárcsa, fékfolyadék','Lengéscsillapító, rugó, gömbfej','Futómű-geometria beállítása','Töltés, tisztítás, szivárgáskeresés','Mérés, csere, töltésellenőrzés','Hibakód-olvasás, hibakeresés'],
+m:['Jó napot! Árajánlatot szeretnék kérni.','Munka','Autó','Teljesítmény','Üzemanyag','Km-óra','Alvázszám','Leírás','Név']},
+ro:{title:'GNG Autoservice – service auto, Gheorgheni',home:'GNG Autoservice, pagina principală',navl:'Meniu principal',nav1:'Servicii',nav2:'Ofertă',nav3:'Contact',
+h1:'Cunoaștem mașina <em>piesă cu piesă.</em>',lead:'Verificăm mașina, vă spunem ce am găsit și, cu acordul dumneavoastră, o reparăm.',skip:'Direct la servicii ↓',hint:'Derulați în jos',
+cap2:'Aduceți-o, <em>ne uităm noi.</em>',xpl:'Prezentare și servicii',carl:'Autoturism galben, văzut din lateral',
+mapl:'Hartă: GNG Autoservice, Strada Pescarilor 4, Gheorgheni',maph:'Aici găsiți <em>atelierul.</em>',addr:'Adresă',addrv:'Strada Pescarilor 4, 535500 Gheorgheni',hours:'Program',hoursv:'Luni–Vineri 9:00–17:00',route:'Planificare traseu',mapcap:'Gheorgheni, lângă pârâul Belcina. Butonul Planificare traseu deschide Google Maps.',
+menuh:'Cu ce <em>ne ocupăm?</em>',cta:'Cer ofertă →',qal:'Cerere de ofertă',formh:'Cereți <em>un preț exact.</em>',
+why:'De ce vă cerem aceste date? Aceeași lucrare poate costa foarte diferit de la o mașină la alta, de aceea nu dăm prețuri generale. Vă spunem prețul exact pentru mașina dumneavoastră.',
+h3a:'Pentru ce doriți ofertă?',h3b:'Datele mașinii',
+l_marka:'Marcă',l_tipus:'Model',l_ev:'An fabricație',l_kw:'Putere (kW)',l_uz:'Combustibil <i>(opțional)</i>',l_km:'Kilometraj <i>(opțional)</i>',l_vin:'Serie șasiu (VIN) <i>(opțional, dar ajută mult)</i>',l_le:'Care este problema sau ce lucrare doriți? <i>(opțional)</i>',l_nev:'Nume <i>(opțional)</i>',
+p_marka:'ex. Volkswagen',p_tipus:'ex. Golf',p_ev:'ex. 2014',p_kw:'ex. 77',p_km:'ex. 185000',p_vin:'17 caractere',p_le:'ex. scârțâie în față la frânare',
+e_marka:'Introduceți marca.',e_tipus:'Introduceți modelul.',e_ev:'Introduceți un an, de exemplu 2014.',e_kw:'Introduceți puterea în kW.',
+h_kw:'O găsiți în certificatul de înmatriculare, rubrica P.2.',h_vin:'O găsiți în certificatul de înmatriculare, rubrica E. Cu ea căutăm exact piesa potrivită pentru mașina dumneavoastră.',
+o0:'Alegeți',o1:'Benzină',o2:'Motorină',o3:'Hibrid',o4:'Electric',o5:'Benzină + GPL',
+send:'Cer ofertă pe WhatsApp',sendp:'Butonul deschide WhatsApp cu datele completate, dumneavoastră doar trimiteți mesajul.',
+sn:['Motor','Cutie de viteze','Frâne','Suspensie','Geometrie roți','Climatizare','Baterie','Diagnoză'],
+sd:['Reparații, distribuție, schimb de ulei','Reparații cutie, schimb ambreiaj','Plăcuțe, discuri, lichid de frână','Amortizoare, arcuri, pivoți','Reglarea geometriei roților','Încărcare, curățare, depistare scurgeri','Testare, înlocuire, verificare încărcare','Citire coduri de eroare, depanare'],
+m:['Bună ziua! Aș dori o ofertă de preț.','Lucrare','Mașină','Putere','Combustibil','Kilometraj','Serie șasiu (VIN)','Descriere','Nume']},
+en:{title:'GNG Autoservice – car repair, Gheorgheni',home:'GNG Autoservice, home',navl:'Main menu',nav1:'Services',nav2:'Get a quote',nav3:'Contact',
+h1:'We know <em>every part</em> of your car.',lead:'We inspect it, tell you what we found, and repair it with your approval.',skip:'Skip to services ↓',hint:'Scroll down',
+cap2:'Bring it in, <em>we’ll take a look.</em>',xpl:'Introduction and services',carl:'Yellow car, side view',
+mapl:'Map: GNG Autoservice, Strada Pescarilor 4, Gheorgheni',maph:'Here’s where <em>to find us.</em>',addr:'Address',addrv:'Strada Pescarilor 4, 535500 Gheorgheni, Romania',hours:'Opening hours',hoursv:'Monday–Friday 9:00–17:00',route:'Get directions',mapcap:'Gheorgheni, by the Belcina stream. Get directions opens Google Maps.',
+menuh:'What <em>we do</em>',cta:'Get a quote →',qal:'Request a quote',formh:'Ask for <em>an exact price.</em>',
+why:'Why do we ask for these details? The same job can cost very different amounts from one car to another, so we don’t give general prices. We’ll give you an exact price for your car.',
+h3a:'What do you need a quote for?',h3b:'Car details',
+l_marka:'Make',l_tipus:'Model',l_ev:'Year',l_kw:'Power (kW)',l_uz:'Fuel <i>(optional)</i>',l_km:'Mileage (km) <i>(optional)</i>',l_vin:'VIN (chassis number) <i>(optional, but very helpful)</i>',l_le:'What’s the problem, or what work do you need? <i>(optional)</i>',l_nev:'Name <i>(optional)</i>',
+p_marka:'e.g. Volkswagen',p_tipus:'e.g. Golf',p_ev:'e.g. 2014',p_kw:'e.g. 77',p_km:'e.g. 185000',p_vin:'17 characters',p_le:'e.g. squeaks at the front when braking',
+e_marka:'Enter the make.',e_tipus:'Enter the model.',e_ev:'Enter a year, for example 2014.',e_kw:'Enter the power in kW.',
+h_kw:'You’ll find it in field P.2 of the registration certificate.',h_vin:'You’ll find it in field E of the registration certificate. It lets us find exactly the right part for your car.',
+o0:'Choose',o1:'Petrol',o2:'Diesel',o3:'Hybrid',o4:'Electric',o5:'Petrol + LPG',
+send:'Get a quote on WhatsApp',sendp:'The button opens WhatsApp with your details filled in; you just press send.',
+sn:['Engine','Gearbox','Brakes','Suspension','Wheel alignment','Air conditioning','Battery','Diagnostics'],
+sd:['Repairs, timing belt, oil change','Gearbox repair, clutch replacement','Pads, discs, brake fluid','Shock absorbers, springs, ball joints','Suspension geometry setup','Recharge, cleaning, leak detection','Testing, replacement, charging check','Fault code reading, troubleshooting'],
+m:['Hello! I would like to request a quote.','Work','Car','Power','Fuel','Mileage','VIN','Description','Name']}
+};
+let LG='hu';
+try{const u=new URLSearchParams(location.search).get('lang');let v=T[u]?u:null;if(!v){try{v=localStorage.getItem('gng-lang')}catch(e){}}
+if(!T[v]){const n=(navigator.language||'').slice(0,2).toLowerCase();v=T[n]?n:'hu'}LG=v}catch(e){}
+function setLang(l){if(!T[l])return;LG=l;const t=T[l];
+document.documentElement.lang=l;document.title=t.title;
+document.querySelectorAll('[data-i18n]').forEach(n=>{const v=t[n.dataset.i18n];if(v!=null)n.innerHTML=v});
+document.querySelectorAll('[data-i18n-ph]').forEach(n=>{const v=t[n.dataset.i18nPh];if(v!=null)n.placeholder=v});
+document.querySelectorAll('[data-i18n-aria]').forEach(n=>{const v=t[n.dataset.i18nAria];if(v!=null)n.setAttribute('aria-label',v)});
+document.querySelectorAll('[data-sn]').forEach(n=>n.textContent=t.sn[n.dataset.sn]);
+document.querySelectorAll('[data-sd]').forEach(n=>n.textContent=t.sd[n.dataset.sd]);
+document.querySelectorAll('#ck input').forEach((c,i)=>c.value=t.sn[i]);
+document.querySelectorAll('.lng button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false'));
+try{localStorage.setItem('gng-lang',l)}catch(e){}
+if(typeof upd==='function')upd();if(typeof draw==='function')draw()}
+document.querySelectorAll('.lng button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 
 const WA='+40 754 530 902';
 for(const a of document.querySelectorAll('.wa')){const t=a.dataset.t||('Jó napot! Időpontot szeretnék kérni'+(a.dataset.s?': '+a.dataset.s:'')+'.');a.href='https://wa.me/'+WA.replace(/\D/g,'')+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'}
@@ -325,11 +397,11 @@ document.getElementById('route').href='https://www.google.com/maps/dir/?api=1&de
 document.getElementById('route').target='_blank';
 const qs=id=>document.getElementById(id),qsend=qs('qsend');
 const req=[['f-marka',v=>v.trim().length>0],['f-tipus',v=>v.trim().length>0],['f-ev',v=>/^(19[5-9]\d|20[0-3]\d)$/.test(v.trim())],['f-kw',v=>/^\d{1,4}$/.test(v.trim())&&+v>0]];
-function qmsg(){const g=id=>qs(id).value.trim();const sv=[...document.querySelectorAll('#ck input:checked')].map(c=>c.value);
-const L=['Jó napot! Árajánlatot szeretnék kérni.'];if(sv.length)L.push('Munka: '+sv.join(', '));
-L.push('Autó: '+g('f-marka')+' '+g('f-tipus')+', '+g('f-ev'));L.push('Teljesítmény: '+g('f-kw')+' kW');
-if(g('f-uz'))L.push('Üzemanyag: '+g('f-uz'));if(g('f-km'))L.push('Km-óra: '+g('f-km'));if(g('f-vin'))L.push('Alvázszám: '+g('f-vin').toUpperCase());
-if(g('f-le'))L.push('Leírás: '+g('f-le'));if(g('f-nev'))L.push('Név: '+g('f-nev'));return L.join('\n')}
+function qmsg(){const g=id=>qs(id).value.trim(),m=T[LG].m;const sv=[...document.querySelectorAll('#ck input:checked')].map(c=>c.value);
+const L=[m[0]];if(sv.length)L.push(m[1]+': '+sv.join(', '));
+L.push(m[2]+': '+g('f-marka')+' '+g('f-tipus')+', '+g('f-ev'));L.push(m[3]+': '+g('f-kw')+' kW');
+if(g('f-uz'))L.push(m[4]+': '+g('f-uz'));if(g('f-km'))L.push(m[5]+': '+g('f-km'));if(g('f-vin'))L.push(m[6]+': '+g('f-vin').toUpperCase());
+if(g('f-le'))L.push(m[7]+': '+g('f-le'));if(g('f-nev'))L.push(m[8]+': '+g('f-nev'));return L.join('\n')}
 function upd(){qsend.href='https://wa.me/'+WA.replace(/\D/g,'')+'?text='+encodeURIComponent(qmsg())}
 document.getElementById('qf').addEventListener('input',e=>{const f=e.target.closest('.f');if(f)f.classList.remove('bad');upd()});
 document.getElementById('ck').addEventListener('change',upd);upd();
@@ -423,7 +495,7 @@ el.style.transform=`translate(${x}px,${y}px) rotate(${rot}deg)`;
 }else pts.forEach(el=>el.style.opacity=0);
 }
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(draw)}},{passive:true});
-addEventListener('resize',draw);document.fonts&&document.fonts.ready.then(draw);draw();
+addEventListener('resize',draw);setLang(LG);document.fonts&&document.fonts.ready.then(draw);draw();
 const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}},{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 }
